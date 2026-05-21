@@ -1,0 +1,7 @@
+PyYAML
+requests
+pandas
+json
+duckdb
+textblob
+
